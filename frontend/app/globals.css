@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  /* ── 品牌色彩体系 ── */
+  --color-sas-bg: #F6F7F9;
+  --color-sas-card: #FFFFFF;
+  --color-sas-border: #E2E4E9;
+  --color-sas-text-main: #0F172A;
+  --color-sas-text-muted: #64748B;
+
+  /* 香槟金色阶 */
+  --color-sas-gold: #C5A059;
+  --color-sas-gold-light: #E6C57A;
+  --color-sas-gold-dark: #A68446;
+  --color-sas-gold-glow: rgba(197, 160, 89, 0.15);
+
+  /* 字体 — 中文优先思源黑体 */
+  --font-sans: 'Noto Sans SC', 'Inter', 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Noto Serif SC', 'Playfair Display', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* 渐变 */
+  --background-image-gold-gradient: linear-gradient(135deg, #C5A059 0%, #E6C57A 100%);
+  --background-image-grid-pattern: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h40v40H0V0zm1 1h38v38H1V1z' fill='%23e5e7eb' fill-opacity='0.5' fill-rule='evenodd'/%3E%3C/svg%3E");
+
+  /* 定制阴影 */
+  --shadow-saas-card: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
+  --shadow-saas-card-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  --shadow-gold-glow: 0 0 20px rgba(197, 160, 89, 0.4);
+}
+
+body {
+  background-color: #F6F7F9;
+  color: #0F172A;
+  font-family: 'Noto Sans SC', 'Inter', 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 隐藏滚动条但保留功能 */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #C5A059; }
